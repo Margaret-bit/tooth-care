@@ -1,0 +1,80 @@
+.seller_content{
+  width: 100%;
+  height: 90vh;
+  background-color: white;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+
+  & h2{
+    text-align: center;
+    font-size: 40px;
+  }
+}
+
+.seller_cards{
+  width: 100%;
+  height: 85%;
+  display: flex;
+  gap: 10px;
+}
+
+.boxes_pic{
+  width: 100%;
+  height: 80%;
+  position: relative;
+  cursor: pointer;
+  background-image: url('https://bitetoothpastebits.com/cdn/shop/files/pc-tpb-wf-2oz-mint-fluoride-no-bg.png?v=1701367239&width=550');
+  background-size: cover;
+}
+
+.boxes2{
+  background-image: url('https://bitetoothpastebits.com/cdn/shop/files/pdp-product-card-desktop-silver-case-open-no-bg.png?v=1705442119&width=550');
+  background-size: cover;
+}
+
+.boxes1{
+  background-image: url('https://bitetoothpastebits.com/cdn/shop/files/pc-mouthwash-no-bg.png?v=1701372644&width=550');
+  background-size: cover;
+}
+
+.boxes{
+  width: 400px;
+  height: 500px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  border: 1px solid black;
+
+  & button{
+    width: 358px;
+    height: 50px;
+    background-color: black;
+    color: white;
+    border: none;
+    position: absolute;
+    top: 518.25%;
+    right: inherit;
+    cursor: pointer;
+  }
+
+  & button:hover{
+    background-color: #72F2C7;
+    color: black;
+    border: none;
+  }
+
+  & h4{
+    font-size: 25px;
+    padding-left: 20px;
+    cursor: pointer;
+  }
+
+  & h4:hover{
+    text-decoration: underline;
+  }
+}

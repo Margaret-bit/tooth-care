@@ -1,0 +1,171 @@
+.footer_container{
+  width: 100%;
+  height: 50vh;
+  background-color: #131313;
+  display: flex;
+  align-items: center
+
+}
+
+.footer_right{
+  width: 35%;
+  height: 100%;
+  border-right: 2px solid white;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  gap: 30px;
+  color: #ffffff;
+  font-family: Marr Sans Web, sans-serif;
+
+  & h4{
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+   & h4:hover{
+      text-decoration: underline;
+    }
+
+    & h5{
+      font-size: 22px;
+    }
+}
+
+.footer_right-inputsec input{
+  width: 300px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  color: #d4cfcf;
+  border-bottom: 2px solid white;
+  padding: 10px;
+}
+
+.footer_right-inputsec input:hover{
+  border: 1px solid black;
+}
+
+.the_text{
+  cursor: pointer;
+}
+
+.footer_left{
+  width: 65%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 25px;
+  font-family: Marr Sans Web, sans-serif;
+}
+
+.footer_info{
+  display: flex;
+  gap: 100px;
+}
+
+.footer_shop{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  & h4{
+    color: #ffffff;
+    font-size: 18px;
+  }
+
+  & ul{
+    list-style: none;
+    
+    & li{
+      margin-bottom: 10px;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    & li:hover{
+      text-decoration: underline;
+    }
+  }
+}
+
+.footer_learn{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  & h4{
+    color: #ffffff;
+    font-size: 18px;
+  }
+
+  & ul{
+    list-style: none;
+    
+    & li{
+      margin-bottom: 10px;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    & li:hover{
+      text-decoration: underline;
+    }
+  }
+}
+
+.footer_Help{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  & h4{
+    color: #ffffff;
+    font-size: 18px;
+  }
+
+  & ul{
+    list-style: none;
+    
+    & li{
+      margin-bottom: 10px;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    & li:hover{
+      text-decoration: underline;
+    }
+  }
+}
+
+.footer_follow{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  & h4{
+    color: #ffffff;
+    font-size: 18px;
+  }
+
+  & ul{
+    list-style: none;
+    
+    & li{
+      margin-bottom: 10px;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    & li:hover{
+      text-decoration: underline;
+    }
+  }
+}
+
+.footer_bottom p{
+  color: #ffffff;
+}

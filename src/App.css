@@ -1,0 +1,55 @@
+.app_container{
+  width: 100%;
+  height: max-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.app_header-title-wrapper{
+  width: 100%;
+  height: 88vh;
+  background-image: url('https://bitetoothpastebits.com/cdn/shop/files/jpeg-optimizer_2024.07.01_homepage_hero_desktop_2.jpg?v=1720816230&width=2000');
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  border-bottom: 1px solid black;
+}
+
+.the-other_part{
+  width: 40%;
+  height: 80%;
+  /* margin-left: 70px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  text-align: center
+}
+
+.the-other_part h1{
+  color: #ffffff;
+  font-size: 60px
+}
+
+.the-other_part p{
+  width: 55%;
+  font-size: 25px;
+  color: white
+}
+
+.the-other_part button{
+  width: 330px;
+  height: 45px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer
+}
+
+.the-other_part button:hover{
+  background-color: #72F2C7;
+  color: black;
+}

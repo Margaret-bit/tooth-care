@@ -1,0 +1,151 @@
+.header_container{
+  width: 100%;
+  height: 60px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid black;
+  position: fixed;
+  top: 0;
+}
+
+.header{
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  position: fixed;
+  top: 0;
+}
+
+.header_wrapper{
+  width: 92%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header_text h4{
+  font-size: 15px;
+}
+
+.header_list{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 13px;
+}
+
+.text{
+  width: 100px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.text:hover{
+  border-bottom: 2px solid black;
+}
+
+.header_icon{
+  display: flex;
+  gap: 8px
+}
+
+.drop_down{
+  width: 25%;
+  height: 197vh;
+  background-color: white;
+  position: absolute;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  top: 0;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  gap: 20px;
+
+  & p{
+    padding-left: 15px;
+  }
+}
+
+.drop_down-top{
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
+  padding-left: 15px;
+}
+
+.close_btn{
+  color: black;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.drop_down-medlle{
+  width: 100%;
+  height: 30%;
+  background-color: #999;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  overflow-y: auto;
+}
+
+.second{
+  width: 100%;
+  height: 98px;
+  border: 1px solid white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.second_pic{
+  width: 30%;
+  height: 100%;
+}
+
+.second_pic img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.second_text{
+  width: 60%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+
+  & h4{
+    font-size: 15px;
+  }
+
+  & p{
+    font-size: 12px;
+    padding: 0;
+    width: 90%;
+  }
+
+  & button{
+    background-color: transparent;
+    border: none;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}
